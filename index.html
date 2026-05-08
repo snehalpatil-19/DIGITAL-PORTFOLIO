@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Snehal Patil | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">SP</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-image-wrap">
+        <!-- Replace the src below with your actual photo path e.g. src="manushri.jpg" -->
+        <img src="C:\Users\HP\Desktop\portfolio 242\WhatsApp Image 2026-04-13 at 7.50.39 PM.jpeg" alt="Snehal Patil" class="hero-photo" onerror="this.style.display='none'; document.getElementById('photo-placeholder').style.display='flex'"/>
+        <div class="photo-placeholder" id="photo-placeholder">
+          <i class="fas fa-user"></i>
+          
+        </div>
+      </div>
+      <div class="hero-text">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">Snehal<br/><span>Patil</span></h1>
+        <p class="hero-tagline">Computer Engineering Student  &nbsp;·&nbsp; Innovator</p>
+        <p class="hero-intro">A passionate 1st year Computer Engineering student at MITAOE, Pune — enthusiastic about technology, creativity, and continuous learning. I love combining technical skills with creative thinking to build meaningful solutions.</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-down"><i class="fas fa-chevron-down"></i></div>
+  </section>
+
+  <!-- ACCORDION SECTIONS WRAPPER -->
+  <main class="accordion-main">
+
+    <!-- ABOUT ME -->
+    <section class="accordion-section" id="about">
+      <div class="accordion-header" onclick="toggleAccordion('about-body', this)">
+        <span class="acc-icon"><i class="fas fa-user-circle"></i></span>
+        <h2>About Me</h2>
+        <span class="acc-arrow"><i class="fas fa-chevron-down"></i></span>
+      </div>
+      <div class="accordion-body" id="about-body">
+        <div class="about-grid">
+          <div class="about-text">
+            <h3>My Journey</h3>
+            <p>I am Snehal Patil, a first-year Computer Engineering student at MIT Academy of Engineering, Alandi (Pune). My journey into technology started with a deep curiosity about how things work — from how websites appear on a screen to how programs solve complex problems.</p>
+            <p>I believe that the best engineers are not just coders but creative problem-solvers. I blend my technical curiosity with my love for art, music, and visual storytelling to approach every challenge differently.</p>
+            <p>Currently, I am focused on building a strong foundation in programming languages, understanding data structures, and exploring the exciting world of Artificial Intelligence and Web Development.</p>
+            <div class="about-tags">
+              <span>🎓 MITAOE, Pune</span>
+              <span>💻 Computer Engineering</span>
+              <span>🌱 1st Year</span>
+              <span>📍 Pune, India</span>
+            </div>
+          </div>
+          <div class="about-goals">
+            <h3>My Goals</h3>
+            <div class="goal-card">
+              <h4><i class="fas fa-bullseye"></i> Short-Term Goals</h4>
+              <ul>
+                <li>Master Python, C, and JavaScript</li>
+                <li>Build 3+ real-world projects</li>
+                <li>Improve problem-solving on platforms like LeetCode</li>
+                <li>Contribute to open-source projects</li>
+                <li>Earn industry-recognized certifications</li>
+              </ul>
+            </div>
+            <div class="goal-card">
+              <h4><i class="fas fa-rocket"></i> Long-Term Goals</h4>
+              <ul>
+                <li>Become a successful Software Engineer</li>
+                <li>Contribute to innovative AI and Web technologies</li>
+                <li>Build impactful tech solutions for real problems</li>
+                <li>Lead a strong engineering team someday</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- PERSONALITY -->
+        <div class="personality-strip">
+          <div class="p-trait"><i class="fas fa-fire"></i><span>Hardworking</span></div>
+          <div class="p-trait"><i class="fas fa-palette"></i><span>Creative</span></div>
+          <div class="p-trait"><i class="fas fa-star"></i><span>Dedicated</span></div>
+          <div class="p-trait"><i class="fas fa-smile"></i><span>Positive</span></div>
+          <div class="p-trait"><i class="fas fa-brain"></i><span>Growth Mindset</span></div>
+        </div>
+
+        <!-- HOBBIES -->
+        <div class="hobbies-row">
+          <h3>Hobbies & Interests</h3>
+          <div class="hobbies-grid">
+            <div class="hobby-card"><i class="fas fa-music"></i><span>Music</span></div>
+            <div class="hobby-card"><i class="fas fa-pencil-alt"></i><span>Drawing</span></div>
+            <div class="hobby-card"><i class="fas fa-book-open"></i><span>Learning</span></div>
+            <div class="hobby-card"><i class="fas fa-code"></i><span>Coding</span></div>
+            <div class="hobby-card"><i class="fas fa-camera"></i><span>Photography</span></div>
+            <div class="hobby-card"><i class="fas fa-video"></i><span>Video Editing</span></div>
+          </div>
+        </div>
+
+        <!-- LANGUAGES & EXPLORING -->
+        <div class="two-col-row">
+          <div class="info-card">
+            <h3><i class="fas fa-language"></i> Languages Known</h3>
+            <div class="lang-list">
+              <div class="lang-item"><span>English</span><div class="lang-bar"><div style="width:85%"></div></div></div>
+              <div class="lang-item"><span>Hindi</span><div class="lang-bar"><div style="width:90%"></div></div></div>
+              <div class="lang-item"><span>Marathi</span><div class="lang-bar"><div style="width:95%"></div></div></div>
+            </div>
+          </div>
+          <div class="info-card">
+            <h3><i class="fas fa-search"></i> Currently Exploring</h3>
+            <ul class="explore-list">
+              <li><i class="fas fa-robot"></i> Artificial Intelligence & ML</li>
+              <li><i class="fas fa-globe"></i> Web Development (HTML, CSS, JS)</li>
+            
+    
+              <li><i class="fas fa-cloud"></i> cloud Technologies</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="accordion-section" id="skills">
+      <div class="accordion-header" onclick="toggleAccordion('skills-body', this)">
+        <span class="acc-icon"><i class="fas fa-tools"></i></span>
+        <h2>Skills</h2>
+        <span class="acc-arrow"><i class="fas fa-chevron-down"></i></span>
+      </div>
+      <div class="accordion-body" id="skills-body">
+        <div class="skills-grid">
+
+          <div class="skill-category">
+            <h3><i class="fas fa-laptop-code"></i> Technical Skills</h3>
+            <div class="skill-items">
+              <div class="skill-item"><span>Python</span><div class="skill-bar"><div style="width:70%"></div></div></div>
+              <div class="skill-item"><span>C Programming</span><div class="skill-bar"><div style="width:65%"></div></div></div>
+              <div class="skill-item"><span>HTML</span><div class="skill-bar"><div style="width:75%"></div></div></div>
+              <div class="skill-item"><span>CSS</span><div class="skill-bar"><div style="width:65%"></div></div></div>
+              <div class="skill-item"><span>MS Office</span><div class="skill-bar"><div style="width:80%"></div></div></div>
+              <div class="skill-item"><span>Problem Solving</span><div class="skill-bar"><div style="width:72%"></div></div></div>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3><i class="fas fa-paint-brush"></i> Creative Skills</h3>
+            <div class="skill-items">
+              <div class="skill-item"><span>Video Editing</span><div class="skill-bar"><div style="width:75%"></div></div></div>
+              <div class="skill-item"><span>Photography</span><div class="skill-bar"><div style="width:70%"></div></div></div>
+              <div class="skill-item"><span>Sketching</span><div class="skill-bar"><div style="width:68%"></div></div></div>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3><i class="fas fa-hands-helping"></i> Soft Skills</h3>
+            <div class="soft-skills">
+              <div class="soft-card"><i class="fas fa-comments"></i><h4>Communication</h4><p>Clear, confident, and effective verbal and written communication with peers and faculty.</p></div>
+              <div class="soft-card"><i class="fas fa-users"></i><h4>Teamwork</h4><p>Collaborative mindset with the ability to work in diverse and fast-paced team environments.</p></div>
+              <div class="soft-card"><i class="fas fa-lightbulb"></i><h4>Creativity</h4><p>Innovative thinking that helps in designing unique solutions to everyday problems.</p></div>
+              <div class="soft-card"><i class="fas fa-sync-alt"></i><h4>Adaptability</h4><p>Quick learner who thrives in changing environments and embraces new technologies.</p></div>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3><i class="fas fa-wrench"></i> Tools & Technologies</h3>
+            <div class="tools-row">
+              <span class="tool-badge"><i class="fab fa-python"></i> Python</span>
+              <span class="tool-badge"><i class="fab fa-html5"></i> HTML5</span>
+              <span class="tool-badge"><i class="fab fa-css3-alt"></i> CSS3</span>
+              <span class="tool-badge"><i class="fas fa-terminal"></i> GCC / C</span>
+              <span class="tool-badge"><i class="fab fa-github"></i> GitHub</span>
+              <span class="tool-badge"><i class="fas fa-database"></i> MySQL (Basic)</span>
+              <span class="tool-badge"><i class="fab fa-microsoft"></i> MS Office</span>
+              <span class="tool-badge"><i class="fas fa-video"></i> Video Editor</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="accordion-section" id="projects">
+      <div class="accordion-header" onclick="toggleAccordion('projects-body', this)">
+        <span class="acc-icon"><i class="fas fa-project-diagram"></i></span>
+        <h2>Projects</h2>
+        <span class="acc-arrow"><i class="fas fa-chevron-down"></i></span>
+      </div>
+      <div class="accordion-body" id="projects-body">
+        <div class="projects-grid">
+
+          <div class="project-card">
+            <!-- Replace src with your actual project image -->
+            <div class="project-img-wrap">
+              <img src="C:\Users\HP\Desktop\portfolio 242\WhatsApp Image 2026-04-26 at 6.38.24 PM.jpeg" alt="Rain Water Detector" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+              <div class="project-img-placeholder"><i class="fas fa-image"></i><span>Insert Project Image Here</span></div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag">IoT / Hardware</span>
+              <h3>Rain Water Detector</h3>
+              <p><strong>Purpose:</strong> An automatic system to detect rainfall and trigger alerts or automated responses like closing windows/vents.</p>
+              <p><strong>Technologies Used:</strong> Arduino, C Programming, Sensors, LED indicators</p>
+              <p><strong>Features:</strong> Real-time rain detection, buzzer alert, LED signal output, low-cost design</p>
+              <p><strong>Outcome:</strong> Successfully demonstrated smart automation for household use with minimal components.</p>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-img-wrap">
+              <img src="C:\Users\HP\Desktop\portfolio 242\WhatsApp Image 2026-04-26 at 6.34.36 PM.jpeg" alt="QR Management System" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+              <div class="project-img-placeholder"><i class="fas fa-image"></i><span>Insert Project Image Here</span></div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag">Web / Management</span>
+              <h3>QR Management System for College Parking</h3>
+              <p><strong>Purpose:</strong> Digitize and streamline college parking management using QR code scanning for vehicle entry/exit.</p>
+              <p><strong>Technologies Used:</strong> Python, HTML, CSS, QR Code Libraries, Database</p>
+              <p><strong>Features:</strong> QR code generation per vehicle, scan-based entry/exit, real-time slot availability display</p>
+              <p><strong>Outcome:</strong> Reduced manual effort and improved parking efficiency on campus.</p>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-img-wrap">
+              <img src="C:\Users\HP\Desktop\portfolio 242\WhatsApp Image 2026-04-26 at 7.19.17 PM.jpeg" alt="Traffic Light Signal System" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+              <div class="project-img-placeholder"><i class="fas fa-image"></i><span>Insert Project Image Here</span></div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag">Embedded / Simulation</span>
+              <h3>Traffic Light Signal System</h3>
+              <p><strong>Purpose:</strong> Simulate a real-world traffic light system using microcontroller programming to manage traffic flow.</p>
+              <p><strong>Technologies Used:</strong> Arduino, C Programming, LEDs, Timers</p>
+              <p><strong>Features:</strong> Timed signal cycling, pedestrian mode, emergency override capability</p>
+              <p><strong>outcomes:</strong> Demonstrated understanding of sequential logic, timing circuits, and embedded systems.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="accordion-section" id="experience">
+      <div class="accordion-header" onclick="toggleAccordion('experience-body', this)">
+        <span class="acc-icon"><i class="fas fa-briefcase"></i></span>
+        <h2>Experience</h2>
+        <span class="acc-arrow"><i class="fas fa-chevron-down"></i></span>
+      </div>
+      <div class="accordion-body" id="experience-body">
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Academic Project Work</h3>
+              <span class="timeline-date">2024 – Present</span>
+              <p>Worked on multiple hands-on academic projects including IoT-based systems and software tools, developing practical engineering skills outside the classroom.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Self-Learning & Online Courses</h3>
+              <span class="timeline-date">2023 – Present</span>
+              <p>Completed certifications from Cisco, NASSCOM, Anthropic, and IBM — continuously upskilling through structured online learning paths.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Team Collaboration & Workshops</h3>
+              <span class="timeline-date">2024</span>
+              <p>Participated in college-level workshops, hackathons, and team-based learning activities, building communication and collaborative problem-solving skills.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Creative Work – Video Editing & Design</h3>
+              <span class="timeline-date">2022 – Present</span>
+              <p>Created video content, photography projects, and visual designs for personal and academic use, developing a strong aesthetic sensibility.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="accordion-section" id="certifications">
+      <div class="accordion-header" onclick="toggleAccordion('cert-body', this)">
+        <span class="acc-icon"><i class="fas fa-certificate"></i></span>
+        <h2>Certifications</h2>
+        <span class="acc-arrow"><i class="fas fa-chevron-down"></i></span>
+      </div>
+      <div class="accordion-body" id="cert-body">
+        <div class="cert-grid">
+
+          <div class="cert-card">
+            <div class="cert-img-wrap">
+              <!-- Replace src with actual certificate image -->
+              <img src="C:\Users\HP\Desktop\portfolio 242\WhatsApp Image 2026-04-26 at 7.38.56 PM.jpeg" alt="Cisco Certificate" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+              <div class="cert-img-placeholder"><i class="fas fa-award"></i><span>Insert Certificate Image Here<br/>Name: Manushri Deokar</span></div>
+            </div>
+            <div class="cert-info">
+              <div class="cert-org cisco">CISCO</div>
+              <h3>Cisco Certification</h3>
+              <p>Networking fundamentals and IT essentials from Cisco Networking Academy, covering core concepts in computer networks and cybersecurity basics.</p>
+            </div>
+          </div>
+
+          <div class="cert-card">
+            <div class="cert-img-wrap">
+              <img src="C:\Users\HP\Desktop\portfolio 242\WhatsApp Image 2026-04-27 at 1.24.50 PM.jpeg" alt="NASSCOM Certificate" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+              <div class="cert-img-placeholder"><i class="fas fa-award"></i><span>Insert Certificate Image Here<br/>Name: Manushri Deokar</span></div>
+            </div>
+            <div class="cert-info">
+              <div class="cert-org nasscom">NASSCOM</div>
+              <h3>NASSCOM Certification</h3>
+              <p>Industry-relevant skills in digital literacy and emerging technologies, endorsed by India's premier IT industry body NASSCOM.</p>
+            </div>
+          </div>
+
+          <div class="cert-card">
+            <div class="cert-img-wrap">
+              <img src="C:\Users\HP\Desktop\portfolio 242\WhatsApp Image 2026-04-26 at 7.43.12 PM.jpeg" alt="Anthropic Certificate" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+              <div class="cert-img-placeholder"><i class="fas fa-award"></i><span>Insert Certificate Image Here<br/>Name: Manushri Deokar</span></div>
+            </div>
+            <div class="cert-info">
+              <div class="cert-org anthropic">ANTHROPIC</div>
+              <h3>Anthropic Certification</h3>
+              <p>Foundational knowledge in Artificial Intelligence, responsible AI usage, and understanding of large language models from Anthropic.</p>
+            </div>
+          </div>
+
+          <div class="cert-card">
+            <div class="cert-img-wrap">
+              <img src= "C:\Users\HP\Desktop\portfolio 242\WhatsApp Image 2026-04-13 at 7.49.48 PM.jpeg"alt="IBM Certificate" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+              <div class="cert-img-placeholder"><i class="fas fa-award"></i><span>Insert Certificate Image Here<br/>Name: Manushri Deokar</span></div>
+            </div>
+            <div class="cert-info">
+              <div class="cert-org ibm">IBM</div>
+              <h3>IBM Certification</h3>
+              <p>Professional certification from IBM SkillsBuild covering data science, AI foundations, and cloud computing essentials.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="accordion-section" id="education">
+      <div class="accordion-header" onclick="toggleAccordion('edu-body', this)">
+        <span class="acc-icon"><i class="fas fa-graduation-cap"></i></span>
+        <h2>Education</h2>
+        <span class="acc-arrow"><i class="fas fa-chevron-down"></i></span>
+      </div>
+      <div class="accordion-body" id="edu-body">
+        <div class="edu-timeline">
+
+          <div class="edu-card current">
+            <div class="edu-badge"><i class="fas fa-university"></i></div>
+            <div class="edu-details">
+              <span class="edu-year current-tag">Current — 2025–2029</span>
+              <h3>B.E. in Computer Engineering</h3>
+              <h4>MIT Academy of Engineering (MITAOE), Alandi, Pune</h4>
+              <p>Pursuing a four-year undergraduate program in Computer Engineering, with focus areas including programming, data structures, algorithms, computer networks, AI, and software engineering.</p>
+              <div class="edu-subjects">
+                <span>Programming</span><span>Data Structures</span><span>Mathematics</span><span>Electronics</span><span>Physics</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="edu-card">
+            <div class="edu-badge"><i class="fas fa-school"></i></div>
+            <div class="edu-details">
+              <span class="edu-year">2023–2025</span>
+              <h3>Higher Secondary Certificate (HSC)</h3>
+              <h4>Science Stream — Maharashtra State Board</h4>
+              <p>Completed 12th grade with Physics, Chemistry, and Mathematics, laying a strong quantitative and scientific foundation for engineering.</p>
+            </div>
+          </div>
+
+          <div class="edu-card">
+            <div class="edu-badge"><i class="fas fa-book"></i></div>
+            <div class="edu-details">
+              <span class="edu-year">Up to 2022</span>
+              <h3>Secondary School Certificate (SSC)</h3>
+              <h4>Maharashtra State Board</h4>
+              <p>Completed 10th grade with strong academic performance, developing foundational skills in mathematics, science, and languages.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="accordion-section" id="achievements">
+      <div class="accordion-header" onclick="toggleAccordion('ach-body', this)">
+        <span class="acc-icon"><i class="fas fa-trophy"></i></span>
+        <h2>Achievements</h2>
+        <span class="acc-arrow"><i class="fas fa-chevron-down"></i></span>
+      </div>
+      <div class="accordion-body" id="ach-body">
+        <div class="achievements-grid">
+          <div class="ach-card"><i class="fas fa-medal"></i><h4>Academic Excellence</h4><p>Consistently maintained strong academic performance throughout school and in the first year of engineering.</p></div>
+          <div class="ach-card"><i class="fas fa-certificate"></i><h4>Multiple Certifications</h4><p>Earned 4+ industry-recognized certifications from Cisco, NASSCOM, IBM, and Anthropic within the first year of college.</p></div>
+          <div class="ach-card"><i class="fas fa-flask"></i><h4>Successful Project Builds</h4><p>Independently built working prototypes: Rain Water Detector, Traffic Light System, and QR Parking System.</p></div>
+          <div class="ach-card"><i class="fas fa-users"></i><h4>Team Collaboration</h4><p>Demonstrated strong teamwork during academic group projects and inter-department workshops at MITAOE.</p></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section" id="contact">
+    <div class="contact-inner">
+      <h2>Get In Touch</h2>
+      <p class="contact-sub">Feel free to reach out — I'm always open to new opportunities, collaborations, or just a conversation!</p>
+      <div class="contact-cards">
+        <a href="mailto:manushri@gmail.com" class="contact-card">
+          <i class="fas fa-envelope"></i>
+          <h4>Email</h4>
+          <span>snehalmpatil19@gmail.com</span>
+        </a>
+        <a href="tel:9309387907" class="contact-card">
+          <i class="fas fa-phone"></i>
+          <h4>Phone</h4>
+          <span>9607384875</span>
+        </a>
+        <div class="contact-card">
+          <i class="fas fa-map-marker-alt"></i>
+          <h4>Location</h4>
+          <span>Pune, India</span>
+        </div>
+      </div>
+      <div class="social-row">
+        <!-- Replace # with your actual profile URLs -->
+        <a href="#" class="social-btn linkedin" target="_blank"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+        <a href="#" class="social-btn github" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+        <a href="#" class="social-btn instagram" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2024 SNEHAL PATIL &nbsp;·&nbsp; Designed with <i class="fas fa-heart"></i> in Pune</p>
+  </footer>
+
+  <script>
+    // ── Accordion Toggle ──
+    function toggleAccordion(bodyId, header) {
+      const body = document.getElementById(bodyId);
+      const arrow = header.querySelector('.acc-arrow i');
+      const isOpen = body.classList.contains('open');
+
+      // Close all
+      document.querySelectorAll('.accordion-body').forEach(b => b.classList.remove('open'));
+      document.querySelectorAll('.acc-arrow i').forEach(a => a.style.transform = 'rotate(0deg)');
+      document.querySelectorAll('.accordion-header').forEach(h => h.classList.remove('active'));
+
+      if (!isOpen) {
+        body.classList.add('open');
+        arrow.style.transform = 'rotate(180deg)';
+        header.classList.add('active');
+        setTimeout(() => body.scrollIntoView({ behavior: 'smooth', block: 'start' }), 150);
+      }
+    }
+
+    // ── Navbar scroll effect ──
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // ── Hamburger menu ──
+    document.getElementById('hamburger').addEventListener('click', () => {
+      document.querySelector('.nav-links').classList.toggle('open');
+    });
+
+    // ── Nav link smooth scroll + close mobile menu ──
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', e => {
+        document.querySelector('.nav-links').classList.remove('open');
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          // If it's an accordion section, open it
+          const body = target.querySelector('.accordion-body');
+          const header = target.querySelector('.accordion-header');
+          if (body && header && !body.classList.contains('open')) {
+            toggleAccordion(body.id, header);
+          } else {
+            target.scrollIntoView({ behavior: 'smooth' });
+          }
+        }
+      });
+    });
+
+    // ── Scroll reveal ──
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.project-card, .cert-card, .edu-card, .ach-card, .hobby-card, .soft-card').forEach(el => {
+      el.classList.add('reveal');
+      observer.observe(el);
+    });
+  </script>
+
+</body>
+</html>
